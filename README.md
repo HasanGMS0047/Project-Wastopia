@@ -4,6 +4,8 @@ A blockchain and IoT platform for transparent, incentive-driven waste management
 
 This repository is [Forest47](https://mohammad-mahadi-hasan-portfolio.vercel.app/)'s (Mohammad Mahadi Hasan) personal presentation of the team's **Wastopia** project, built with Next.js, TypeScript, and a custom green/black identity.
 
+🔗 **Live Demo:** [project-wastopia-five.vercel.app](https://project-wastopia-five.vercel.app/)
+
 <p align="center">
   <img src="docs/screenshot-light.png" alt="Wastopia — light mode" width="49%" />
   <img src="docs/screenshot-dark.png" alt="Wastopia — dark mode" width="49%" />
