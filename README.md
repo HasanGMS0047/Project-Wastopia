@@ -35,32 +35,16 @@ The platform earned **Best Emerging Team – Blockchain Category** at UIU CSE FE
 
 ## Getting Started
 
-### Prerequisites
-
-- Node.js 18.18+ and npm
-
-### Installation
+Requires Node.js 18.18+.
 
 ```bash
 git clone https://github.com/HasanGMS0047/Project-Wastopia.git
 cd Project-Wastopia
 npm install
-```
-
-### Development
-
-```bash
 npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) to view it.
-
-### Production build
-
-```bash
-npm run build
-npm start
-```
 
 ## Project Structure
 
